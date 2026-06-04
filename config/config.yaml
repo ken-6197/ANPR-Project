@@ -1,0 +1,19 @@
+﻿# ANPR System Configuration
+model_path: "models/anpr_system.pt"
+conf_threshold: 0.5
+device: "cpu"
+
+# OCR Settings
+ocr_lang: "en"
+ocr_use_angle_cls: true
+
+# Processing Settings
+frame_skip: 2
+save_output: true
+
+# Paths
+test_images: "test_images"
+output_images: "output_images"
+test_videos: "test_videos"
+output_videos: "output_videos"
+live_captures: "live_captures"
